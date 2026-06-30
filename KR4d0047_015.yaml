@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4d0047/krp/v1/juan/15
+seq: 15
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 原跋曽祖都官以慶厯六年賈榜登進士第嘉祐四年與錢公藻同中材識兼茂明於體用科實為舉首熙寧中知越之山隂縣㑹新法行上書極論其害遂貶監南康軍酒稅纍年竟不仕以沒杞無似馮藉先世遺烈叨躐從班惟知兢懼以保門户先考删定寶藏都官遺文杞頃為閩中常平使者嘗刻之版未成而移漕廣右委之寮屬尚多差舛每以愧恨洎來此邦念都官本以明州觀察推官試大科欲考陳迹則相去百四十餘年不可得知集中自言十五年閒再官於天台四明之二州猶有鄞縣鎮國院記等文存焉因再加讎校而缺其不可知者屬郡博士郡從事刋之以廣其傳仰惟曽祖風節峻厲凛然如生不肖孫曽恃有公論不敢贅辭云慶元六年十月望日曽孫太中大夫徽猷閣待制知慶元軍府事兼㳂海制置使杞謹書
+  hash: sha256:1a2fc008c7b3280dad82e6bc29647812b67f2ff8c960f89694e57423e628fc34
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4d0047_WYG_015-1a, image: WYG1096/WYG1096-0551a.png}
+metadata:
+  title: 都官集
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 23:51:44.207349'
+  juan_title: 原跋
+  source:
+    repository: kanripo
+    path: KR4d0047/KR4d0047_015.txt
+hash: sha256:dbdd83d7e28b11ceeb74804a5453c9f1d49030786c5de686473b8a844c2b3c2b
